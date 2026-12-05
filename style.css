@@ -1,121 +1,112 @@
 body {
-    background-color: #f4f9ff;
+    background-color: #f8fafc;
     font-family: Arial, sans-serif;
     text-align: center;
     color: #1e293b;
     margin: 0;
-    padding: 32px 16px;
+    padding: 36px 16px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
 }
 
 h1 {
-    font-size: 38px;
-    color: #0f172a;
+    font-size: 40px;
+    color: #2563eb;
     margin-top: 0;
     margin-bottom: 18px;
 }
 
-.intro-text {
+.bio {
     font-size: 18px;
-    line-height: 1.6;
-    color: #334155;
+    line-height: 1.65;
+    color: #475569;
     margin-top: 0;
-    margin-bottom: 28px;
+    margin-bottom: 30px;
 }
 
 h2 {
-    font-size: 24px;
+    font-size: 25px;
     color: #0f172a;
     margin-top: 28px;
     margin-bottom: 16px;
 }
 
-.interest-row {
+.interest-stack {
     list-style: none;
     padding: 0;
-    margin: 0 auto 24px;
+    margin: 0 auto 28px;
     display: flex;
-    justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
-}
-
-.interest-row li {
-    background-color: #dbeafe;
-    color: #1d4ed8;
-    font-weight: bold;
-    font-size: 16px;
-    padding: 12px 24px;
-    border-radius: 999px;
-}
-
-.fav-btn {
-    display: inline-block;
-    background-color: #38bdf8; /* biru terang */
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 16px;
-    padding: 14px 32px;
-    border-radius: 999px;
-    margin-bottom: 12px;
-}
-
-.fav-btn:hover {
-    background-color: #0284c7;
-}
-
-.profile-photo {
-    width: 260px;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 6px solid #7dd3fc; /* bingkai biru terang */
-    margin-bottom: 12px;
-}
-
-.contact-form {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
     gap: 12px;
+}
+
+.interest-stack li {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 15px 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.github-link {
+    display: inline-block;
+    color: #1d4ed8;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 3px;
+    margin-bottom: 12px;
+}
+
+.github-link:hover {
+    color: #1e40af;
+    border-bottom-color: #1e40af;
+}
+
+.photo-frame {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 4px solid #3b82f6;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.14);
+    margin-bottom: 12px;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
     flex-wrap: wrap;
     margin-top: 12px;
-    margin-bottom: 36px;
 }
 
 input[type="text"] {
-    width: 320px;
-    max-width: 100%;
-    padding: 14px 20px;
-    border: 2px solid #93c5fd;
-    border-radius: 999px;
-    font-size: 16px;
-    color: #1e293b;
+    padding: 11px 16px;
+    border: 1px solid #93c5fd;
+    border-radius: 10px;
+    font-size: 15px;
     background-color: #ffffff;
-    outline: none;
-}
-
-input[type="text"]:focus {
-    border-color: #2563eb;
+    color: #0f172a;
 }
 
 button {
+    padding: 11px 20px;
     background-color: #2563eb;
     color: #ffffff;
-    font-weight: bold;
-    font-size: 16px;
-    padding: 14px 28px;
     border: none;
-    border-radius: 999px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
     cursor: pointer;
 }
 
 button:hover {
     background-color: #1d4ed8;
-}
-
-footer {
-    color: #64748b;
-    font-size: 15px;
-    margin-top: 20px;
 }
