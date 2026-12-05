@@ -1,7 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-    background-color: lightgray;
+  margin: 0;
+  padding: 28px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff5f8;
+  color: #3a2630;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  background-color: #ffffff;
+  border: 1px solid #ffd6e5;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(219, 39, 119, 0.08);
+  text-align: center;
 }
 
 h1 {
-    color: darkblue;
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: #db2777;
+}
+
+.intro {
+  margin: 0 0 22px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #7a5265;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #be185d;
+}
+
+.minat-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0 auto 18px;
+  padding: 0;
+  max-width: 380px;
+}
+
+.minat-list li {
+  padding: 7px 16px;
+  background-color: #ffe4ef;
+  color: #be185d;
+  border: 1px solid #fbcfe8;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.link-wrap {
+  margin: 0 0 16px;
+}
+
+.link-wrap a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: #fff0f6;
+  font-size: 12px;
+  font-weight: 600;
+  color: #db2777;
+  text-decoration: none;
+  border: 1px solid #f9a8d4;
+}
+
+.link-wrap a:hover {
+  background-color: #ffe4ef;
+  color: #9d174d;
+}
+
+.foto-profil {
+  display: block;
+  margin: 12px auto 18px;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #f9a8d4;
+}
+
+.kontak-form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  max-width: 340px;
+  margin: 10px auto 20px;
+}
+
+.kontak-form input {
+  flex: 1;
+  padding: 8px 14px;
+  font-size: 12px;
+  color: #3a2630;
+  background-color: #fff8fa;
+  border: 1px solid #f4b8ce;
+  border-radius: 999px;
+  outline: none;
+}
+
+.kontak-form input:focus {
+  border-color: #ec4899;
+}
+
+.kontak-form button {
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #ec4899;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.kontak-form button:hover {
+  background-color: #db2777;
+}
+
+footer {
+  margin-top: 14px;
+  font-size: 11px;
+  color: #9d6b82;
 }
